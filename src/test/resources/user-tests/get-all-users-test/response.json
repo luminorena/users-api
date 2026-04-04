@@ -1,0 +1,54 @@
+{
+  "content": [
+    {
+      "id": 1,
+      "login": "ivanov_pro",
+      "email": "ivanov.pro@example.com"
+    },
+    {
+      "id": 2,
+      "login": "petrova_marya",
+      "email": "marya.petrova@mail.ru"
+    },
+    {
+      "id": 3,
+      "login": "sidorov_max",
+      "email": "max.sidorov@yandex.ru"
+    },
+    {
+      "id": 4,
+      "login": "kuznetsova_anna",
+      "email": "anna.kuznetsova@gmail.com"
+    },
+    {
+      "id": 5,
+      "login": "smirnov_dmitry",
+      "email": "dmitry.smirnov@domain.com"
+    }
+  ],
+  "pageable": {
+    "pageNumber": 0,
+    "pageSize": 10,
+    "sort": {
+      "empty": true,
+      "sorted": false,
+      "unsorted": true
+    },
+    "offset": 0,
+    "unpaged": false,
+    "paged": true
+  },
+  "last": true,
+  "totalPages": 1,
+  "totalElements": 5,
+  "size": 10,
+  "number": 0,
+  "sort": {
+    "empty": true,
+    "sorted": false,
+    "unsorted": true
+  },
+  "first": true,
+  "numberOfElements": 5,
+  "empty": false
+}

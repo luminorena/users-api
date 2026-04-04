@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog
+        xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+         https://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-4.5.xsd"
+        logicalFilePath="db/changelog.xml">
+
+    <changeSet id="006-insert-data-users" author="olga_bakhuta">
+        <insert schemaName="warehouse" tableName="users">
+            <column name="login" value="Roke"/>
+            <column name="email" value="roke@email.com"/>
+        </insert>
+        <insert schemaName="warehouse" tableName="users">
+            <column name="login" value="Nikes"/>
+            <column name="email" value="nikes@email.com"/>
+        </insert>
+        <insert schemaName="warehouse" tableName="users">
+            <column name="login" value="Roll"/>
+            <column name="email" value="roll@email.com"/>
+        </insert>
+        <insert schemaName="warehouse" tableName="users">
+            <column name="login" value="Soke"/>
+            <column name="email" value="soke@email.com"/>
+        </insert>
+        <insert schemaName="warehouse" tableName="users">
+            <column name="login" value="Mara"/>
+            <column name="email" value="mara@email.com"/>
+        </insert>
+        <insert schemaName="warehouse" tableName="users">
+            <column name="login" value="Phil"/>
+            <column name="email" value="phil@email.com"/>
+        </insert>
+    </changeSet>
+</databaseChangeLog>
