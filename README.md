@@ -18,7 +18,6 @@
 <pre><code>
 http://localhost:8080/swagger-ui/index.html
 <br>
-<img src="img/img.png" alt="Swagger">
 </code></pre>
 
 
