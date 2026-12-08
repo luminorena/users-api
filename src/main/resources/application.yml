@@ -2,6 +2,9 @@ server:
   port: 9125
 
 spring:
+  output:
+    ansi:
+      enabled: always
   application:
     name: warehouse
 
@@ -15,3 +18,7 @@ spring:
     change-log: classpath:db/changelog/changelog.xml
     default-schema: liquibase
     liquibase-schema: liquibase
+
+logging:
+  file:
+    name: ./logs/warehouse.log

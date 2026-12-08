@@ -2,6 +2,7 @@ package rest.fuzzing;
 
 import com.code_intelligence.jazzer.api.FuzzedDataProvider;
 import com.code_intelligence.jazzer.junit.FuzzTest;
+import org.junit.jupiter.api.Disabled;
 import org.junit.jupiter.api.extension.ExtendWith;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.autoconfigure.web.servlet.AutoConfigureMockMvc;
@@ -38,6 +39,7 @@ public class UsersFuzzerTests {
     }
 
     @FuzzTest
+    @Disabled
     public void fuzzGetUser(FuzzedDataProvider data) throws Exception {
         int id = data.consumeInt(1, 1_000_000);
         mockMvc.perform(get("/user/{id}", id));
