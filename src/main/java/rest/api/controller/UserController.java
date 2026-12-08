@@ -13,23 +13,23 @@ import rest.api.service.UserService;
 
 @RestController
 @RequiredArgsConstructor
-@RequestMapping("/users/v1")
+@RequestMapping("/v1/users")
 public class UserController {
     private final UserService userService;
 
-    @GetMapping("/user/{id}")
+    @GetMapping("/{id}")
     public ResponseEntity<UserDto> getUser(@PathVariable int id) {
        return new ResponseEntity<>(userService.getUserById(id), HttpStatus.OK);
     }
 
-    @GetMapping("/users")
+    @GetMapping
     public ResponseEntity<Page<UserDto>> getAllUsers(@RequestParam(defaultValue = "0") Integer page,
                                                      @RequestParam(defaultValue = "10") Integer size) {
         Pageable pageable = PageRequest.of(page, size);
         return new ResponseEntity<>(userService.getAllUsers(pageable), HttpStatus.OK);
     }
 
-    @PostMapping("/add_user")
+    @PostMapping("/create")
     public ResponseEntity<String> createUser(
             @RequestBody @Valid UserDto userDto) {
         userService.createUser(userDto.getLogin(), userDto.getEmail());
@@ -45,7 +45,7 @@ public class UserController {
         return ResponseEntity.noContent().build();
     }
 
-    @PutMapping("/user")
+    @PutMapping("/update")
     public ResponseEntity<UserDto> updateProduct(
             @RequestBody @Valid UserDto userDto)  {
         UserDto response = userService.updateUser(

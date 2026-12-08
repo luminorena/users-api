@@ -1,14 +1,17 @@
 server:
-  port: 8080
+  port: 9125
 
 spring:
   application:
     name: warehouse
 
-  liquibase:
-    url: jdbc:postgresql://localhost:5432/warehouse?currentSchema=liquibase
-    user: postgres
+  datasource:
+    url: jdbc:postgresql://localhost:5432/warehouse
+    username: postgres
     password: postgres
-    change-log: db/changelog/changelog.xml
+    driver-class-name: org.postgresql.Driver
+
+  liquibase:
+    change-log: classpath:db/changelog/changelog.xml
     default-schema: liquibase
     liquibase-schema: liquibase
